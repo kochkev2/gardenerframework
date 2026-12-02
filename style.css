@@ -1,0 +1,24 @@
+/* Ai assisted framework debugging. */
+/* Ai also used to help organize code afterwards in index.html */
+
+:root {
+    --forest-green: #294536;
+    --sage-green: #82977A;
+    --linen: #F6F3E9;
+    --terracotta: #BF805C;
+    --soil: #302E28;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    background-color: var(--linen);
+    color: var(--soil);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: "Playfair Display", serif;
+    color: var(--forest-green);
+}
